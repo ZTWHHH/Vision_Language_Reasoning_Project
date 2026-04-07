@@ -1,0 +1,12 @@
+torch==2.2.0
+torchvision==0.17.0
+torchaudio==2.2.0
+datasets
+transformers==4.33.1 
+timm==0.4.12 
+sentencepiece==0.1.99 
+numpy==1.26.4
+einops
+pandas
+pillow
+datasets

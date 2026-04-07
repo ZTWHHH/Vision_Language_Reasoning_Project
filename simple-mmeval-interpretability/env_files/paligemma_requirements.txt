@@ -1,0 +1,7 @@
+transformers==4.47.1
+torch
+bitsandbytes 
+accelerate
+pillow
+pandas
+datasets

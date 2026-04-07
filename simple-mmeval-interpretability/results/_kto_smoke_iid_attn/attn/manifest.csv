@@ -1,0 +1,2 @@
+eval_id,id,batch_id,concept_type,stage_lvl,gold_letter,pred_letter,response,gold_answer,vqa_accuracy,correct,top1_top2_margin,decision_pos,total_seq_len,total_visual_tokens,total_text_tokens,model_name,run_id
+0,0,,['IID'],,,,!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,gray,0.0,False,nan,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,f841fa22

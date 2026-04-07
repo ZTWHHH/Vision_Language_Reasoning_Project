@@ -1,0 +1,1222 @@
+eval_id,id,batch_id,concept_type,stage_lvl,gold_letter,pred_letter,response,gold_answer,vqa_accuracy,correct,top1_top2_margin,decision_pos,total_seq_len,total_visual_tokens,total_text_tokens,model_name,run_id
+7,7,,['IID'],,,,STOP,stop,1.0,True,2.6875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+15,15,,['IID'],,,,Daytime.,night,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+23,23,,['IID'],,,,Tile,wood,0.0,False,0.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+31,31,,['IID'],,,,Doctor,biker,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+39,39,,['IID'],,,,No,yes,0.0,False,2.75,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+47,47,,['IID'],,,,0,1,0.0,False,1.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+55,55,,['IID'],,,,No,yes,0.3333333333333333,True,1.0,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+63,63,,['IID'],,,,snow,blender,0.0,False,0.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+71,71,,['IID'],,,,Water,flowers,0.0,False,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+79,79,,['IID'],,,,Apple,banana,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+87,87,,['IID'],,,,dock,dock,1.0,True,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+95,95,,['IID'],,,,No,no,1.0,True,3.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+103,103,,['IID'],,,,No,no,1.0,True,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+111,111,,['IID'],,,,No,yes,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+119,119,,['IID'],,,,To emphasize its importance or appeal.,cake,0.0,False,1.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+127,127,,['IID'],,,,No,yes,0.3333333333333333,True,1.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+135,135,,['IID'],,,,No,no,1.0,True,2.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+143,143,,['IID'],,,,No.,yes,0.0,False,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+151,151,,['IID'],,,,A backpack.,rifle,0.0,False,2.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+159,159,,['IID'],,,,Yes.,no,0.6666666666666666,True,0.5,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+167,167,,['IID'],,,,White,yellow,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+175,175,,['IID'],,,,Swim.,serve ball,0.0,False,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+183,183,,['IID'],,,,Grass,grass,1.0,True,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+191,191,,['IID'],,,,No,no,1.0,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+199,199,,['IID'],,,,No,yes,0.0,False,2.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+207,207,,['IID'],,,,0,2,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+215,215,,['IID'],,,,2,3,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+223,223,,['IID'],,,,Two,2,1.0,True,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+231,231,,['IID'],,,,No,yes,0.0,False,2.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+239,239,,['IID'],,,,No,no,1.0,True,1.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+247,247,,['IID'],,,,The man is wearing a black leather jacket.,suit,0.0,False,0.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+255,255,,['IID'],,,,No,no,1.0,True,6.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+263,263,,['IID'],,,,0,25,0.0,False,1.375,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+271,271,,['IID'],,,,2,0,0.6666666666666666,True,0.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+279,279,,['IID'],,,,Dog,giraffe,0.0,False,1.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+287,287,,['IID'],,,,DHL,old n supply co,0.0,False,0.5625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+295,295,,['IID'],,,,No,yes,1.0,True,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+303,303,,['IID'],,,,Right,both,0.0,False,0.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+311,311,,['IID'],,,,No,no,1.0,True,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+319,319,,['IID'],,,,0,3,0.0,False,1.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+327,327,,['IID'],,,,0,0,1.0,True,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+335,335,,['IID'],,,,The person is standing.,talking on phone,0.0,False,1.1875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+343,343,,['IID'],,,,White,white,1.0,True,0.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+351,351,,['IID'],,,,No,no,1.0,True,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+359,359,,['IID'],,,,No,no,1.0,True,2.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+367,367,,['IID'],,,,The sky.,trees,0.0,False,3.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+375,375,,['IID'],,,,Oak,oak,0.6666666666666666,True,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+383,383,,['IID'],,,,Metric ruler,egyptian,0.0,False,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+391,391,,['IID'],,,,No,no,1.0,True,2.375,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+399,399,,['IID'],,,,Basketball,tennis,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+5,5,,['IID'],,,,On,off,0.0,False,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+13,13,,['IID'],,,,0,3,0.0,False,0.25,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+21,21,,['IID'],,,,No,no,1.0,True,2.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+29,29,,['IID'],,,,No,no,1.0,True,6.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+37,37,,['IID'],,,,nothing,owl,0.0,False,0.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+45,45,,['IID'],,,,No,yes,0.3333333333333333,True,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+53,53,,['IID'],,,,No,yes,0.0,False,4.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+61,61,,['IID'],,,,No,yes,0.0,False,2.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+69,69,,['IID'],,,,A phone.,phone,1.0,True,2.1875,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+77,77,,['IID'],,,,On top of the desk.,under,0.0,False,0.625,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+85,85,,['IID'],,,,Standing,sitting,0.0,False,0.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+93,93,,['IID'],,,,Yes.,yes,1.0,True,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+101,101,,['IID'],,,,Soccer,surfing,0.0,False,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+109,109,,['IID'],,,,No.,no,1.0,True,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+117,117,,['IID'],,,,No,yes,0.0,False,3.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+125,125,,['IID'],,,,No.,no,1.0,True,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+133,133,,['IID'],,,,No.,no,1.0,True,2.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+141,141,,['IID'],,,,Yes.,yes,1.0,True,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+149,149,,['IID'],,,,Highwayway,dirt,0.0,False,1.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+157,157,,['IID'],,,,No,no,1.0,True,2.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+165,165,,['IID'],,,,Super Bowl LVI,baseball game,0.0,False,0.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+173,173,,['IID'],,,,No,no,1.0,True,1.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+181,181,,['IID'],,,,Ravioli,pizza,0.0,False,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+189,189,,['IID'],,,,Right,right,1.0,True,0.25,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+197,197,,['IID'],,,,No parking.,stop,0.0,False,0.875,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+205,205,,['IID'],,,,No,yes,0.3333333333333333,True,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+213,213,,['IID'],,,,White,gray,0.0,False,1.75,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+221,221,,['IID'],,,,No,yes,1.0,True,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+229,229,,['IID'],,,,No,yes,0.3333333333333333,True,1.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+237,237,,['IID'],,,,No,no,1.0,True,2.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+245,245,,['IID'],,,,"The floor is made of wood, and the cabinets are made of wood.",wood,0.0,False,0.75,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+253,253,,['IID'],,,,On the cutting board.,cutting board,1.0,True,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+261,261,,['IID'],,,,No,yes,0.0,False,3.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+269,269,,['IID'],,,,This appears to be a domestic shorthair cat.,calico,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+277,277,,['IID'],,,,No,yes,0.0,False,2.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+285,285,,['IID'],,,,grass,road,0.0,False,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+293,293,,['IID'],,,,Pepperoni,cheese,0.0,False,2.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+301,301,,['IID'],,,,Blue,blue,1.0,True,0.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+309,309,,['IID'],,,,No,no,1.0,True,1.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+317,317,,['IID'],,,,Fence,fence,1.0,True,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+325,325,,['IID'],,,,No,no,1.0,True,2.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+333,333,,['IID'],,,,White,black and white,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+341,341,,['IID'],,,,1,1,1.0,True,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+349,349,,['IID'],,,,Blue,white,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+357,357,,['IID'],,,,nothing,cat food,0.0,False,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+365,365,,['IID'],,,,White,tan,0.0,False,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+373,373,,['IID'],,,,2,1,0.0,False,0.0,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+381,381,,['IID'],,,,Meow,bark,0.0,False,0.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+389,389,,['IID'],,,,No,no,1.0,True,2.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+397,397,,['IID'],,,,0,1,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+2,2,,['IID'],,,,White,white,1.0,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+10,10,,['IID'],,,,No,yes,0.3333333333333333,True,0.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+18,18,,['IID'],,,,No,no,1.0,True,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+26,26,,['IID'],,,,No,yes,0.0,False,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+34,34,,['IID'],,,,0,5,0.0,False,0.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+42,42,,['IID'],,,,The guy has a neutral or slightly confused expression.,determination,0.0,False,0.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+50,50,,['IID'],,,,No,yes,0.0,False,0.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+58,58,,['IID'],,,,0,8,0.0,False,1.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+66,66,,['IID'],,,,Chair,chair,1.0,True,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+74,74,,['IID'],,,,Hat,hat,1.0,True,0.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+82,82,,['IID'],,,,Yes.,no,0.3333333333333333,True,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+90,90,,['IID'],,,,No,no,1.0,True,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+98,98,,['IID'],,,,No.,yes,0.0,False,1.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+106,106,,['IID'],,,,No.,no,1.0,True,1.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+114,114,,['IID'],,,,Avocado,apple,0.0,False,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+122,122,,['IID'],,,,No.,yes,0.3333333333333333,True,4.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+130,130,,['IID'],,,,Blue,black,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+138,138,,['IID'],,,,No.,yes,1.0,True,1.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+146,146,,['IID'],,,,0,30,0.0,False,0.5,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+154,154,,['IID'],,,,School bus,passenger,0.0,False,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+162,162,,['IID'],,,,"The ripples indicate movement or disturbance in the water, possibly from wind, an object moving through it, or a fish swimming.",wind,0.0,False,0.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+170,170,,['IID'],,,,Green,brown,0.6666666666666666,True,3.0,441,442,391,49,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+178,178,,['IID'],,,,Helmet,hat,0.0,False,1.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+186,186,,['IID'],,,,Basketball,frisbee,0.0,False,0.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+194,194,,['IID'],,,,Babolat,wilson,0.0,False,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+202,202,,['IID'],,,,Crosswalk,crosswalk,1.0,True,0.1875,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+210,210,,['IID'],,,,Warm,warm,1.0,True,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+218,218,,['IID'],,,,By splashing water on themselves.,water,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+226,226,,['IID'],,,,No,yes,0.0,False,0.75,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+234,234,,['IID'],,,,No,yes,1.0,True,1.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+242,242,,['IID'],,,,No,yes,0.0,False,2.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+250,250,,['IID'],,,,Basketball,soccer,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+258,258,,['IID'],,,,No,no,1.0,True,4.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+266,266,,['IID'],,,,The people are standing.,sitting,0.0,False,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+274,274,,['IID'],,,,North America,asia,0.0,False,0.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+282,282,,['IID'],,,,Floral,flowers,1.0,True,0.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+290,290,,['IID'],,,,No,yes,0.0,False,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+298,298,,['IID'],,,,Morning,afternoon,0.6666666666666666,True,1.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+306,306,,['IID'],,,,No,no,1.0,True,2.5,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+314,314,,['IID'],,,,No.,yes,0.0,False,2.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+322,322,,['IID'],,,,To exercise.,to get somewhere,0.0,False,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+330,330,,['IID'],,,,No,no,1.0,True,3.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+338,338,,['IID'],,,,No,yes,0.3333333333333333,True,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+346,346,,['IID'],,,,White,blue,0.0,False,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+354,354,,['IID'],,,,White,red,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+362,362,,['IID'],,,,Swim.,throw ball,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+370,370,,['IID'],,,,No,yes,0.3333333333333333,True,2.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+378,378,,['IID'],,,,No,no,1.0,True,3.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+386,386,,['IID'],,,,Barsbed,help standing,0.0,False,0.5,436,437,391,44,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+394,394,,['IID'],,,,No,yes,0.0,False,2.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+1,1,,['IID'],,,,0,3,0.0,False,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+9,9,,['IID'],,,,2,3,0.3333333333333333,True,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+17,17,,['IID'],,,,No,yes,0.6666666666666666,True,2.625,438,439,391,46,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+25,25,,['IID'],,,,Chess,tennis,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+33,33,,['IID'],,,,No,yes,0.3333333333333333,True,0.75,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+41,41,,['IID'],,,,No,no,1.0,True,2.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+49,49,,['IID'],,,,Blue,red,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+57,57,,['IID'],,,,No,no,1.0,True,2.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+65,65,,['IID'],,,,White,white,1.0,True,1.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+73,73,,['IID'],,,,No,no,1.0,True,5.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+81,81,,['IID'],,,,10:10,4:55,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+89,89,,['IID'],,,,Budweiser,stella artois,0.3333333333333333,True,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+97,97,,['IID'],,,,A phone,phone,1.0,True,2.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+105,105,,['IID'],,,,No,no,1.0,True,3.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+113,113,,['IID'],,,,0,12,0.0,False,0.75,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+121,121,,['IID'],,,,No.,no,1.0,True,3.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+129,129,,['IID'],,,,Top,top,1.0,True,0.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+137,137,,['IID'],,,,No,yes,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+145,145,,['IID'],,,,White,white,1.0,True,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+153,153,,['IID'],,,,No,no,1.0,True,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+161,161,,['IID'],,,,STOP,06231,0.0,False,1.3125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+169,169,,['IID'],,,,No,no,1.0,True,2.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+177,177,,['IID'],,,,2,2,1.0,True,0.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+185,185,,['IID'],,,,Apple,apple,1.0,True,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+193,193,,['IID'],,,,Yes.,no,0.0,False,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+201,201,,['IID'],,,,No,no,1.0,True,1.375,442,443,391,50,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+209,209,,['IID'],,,,Sailboat,pilot,0.0,False,0.4375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+217,217,,['IID'],,,,No,yes,0.0,False,2.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+225,225,,['IID'],,,,No,no,1.0,True,4.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+233,233,,['IID'],,,,A blank white background.,orange,0.0,False,0.875,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+241,241,,['IID'],,,,No Uvertaking,traffic merging,0.0,False,1.0,437,438,391,45,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+249,249,,['IID'],,,,Black and white.,black and white,1.0,True,0.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+257,257,,['IID'],,,,Yes,no,0.0,False,1.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+265,265,,['IID'],,,,No.,yes,0.6666666666666666,True,1.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+273,273,,['IID'],,,,Ship,sailboat,1.0,True,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+281,281,,['IID'],,,,No,yes,0.0,False,4.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+289,289,,['IID'],,,,No,yes,0.0,False,2.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+297,297,,['IID'],,,,No parking.,ucciani,0.0,False,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+305,305,,['IID'],,,,Bathroom,living room,0.0,False,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+313,313,,['IID'],,,,White,blue,0.0,False,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+321,321,,['IID'],,,,Toasting bread.,water,0.0,False,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+329,329,,['IID'],,,,No,no,1.0,True,2.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+337,337,,['IID'],,,,Tile,checkered,1.0,True,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+345,345,,['IID'],,,,None.,pizza,0.0,False,0.0625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+353,353,,['IID'],,,,No,yes,0.6666666666666666,True,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+361,361,,['IID'],,,,No,no,1.0,True,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+369,369,,['IID'],,,,White,red,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+377,377,,['IID'],,,,No,no,1.0,True,5.0,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+385,385,,['IID'],,,,Closed,open,0.3333333333333333,True,0.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+393,393,,['IID'],,,,0,0,1.0,True,3.5,436,437,391,44,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+6,6,,['IID'],,,,1,2,0.0,False,0.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+14,14,,['IID'],,,,No,no,1.0,True,4.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+22,22,,['IID'],,,,The cat is laying on a white surface.,suitcase,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+30,30,,['IID'],,,,Wooden table,wood,0.0,False,1.0,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+38,38,,['IID'],,,,No,yes,0.0,False,2.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+46,46,,['IID'],,,,Taxi,fighting fires,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+54,54,,['IID'],,,,The person is standing next to the tree.,crouching,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+62,62,,['IID'],,,,In the kitchen.,watching,0.0,False,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+70,70,,['IID'],,,,No.,no,1.0,True,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+78,78,,['IID'],,,,0,1,0.0,False,2.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+86,86,,['IID'],,,,No,no,1.0,True,1.125,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+94,94,,['IID'],,,,0,2,0.0,False,1.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+102,102,,['IID'],,,,No.,no,1.0,True,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+110,110,,['IID'],,,,Motorcycle,skateboard,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+118,118,,['IID'],,,,Tax Preparation,food,0.0,False,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+126,126,,['IID'],,,,Closed,open,0.0,False,1.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+134,134,,['IID'],,,,Plate,blender,0.0,False,0.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+142,142,,['IID'],,,,Blue,green,0.0,False,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+150,150,,['IID'],,,,No,yes,0.0,False,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+158,158,,['IID'],,,,Right,not right,0.0,False,0.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+166,166,,['IID'],,,,KJL,mruj,0.0,False,0.3125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+174,174,,['IID'],,,,Basketball,soccer,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+182,182,,['IID'],,,,Rice,sandwich,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+190,190,,['IID'],,,,No,yes,0.6666666666666666,True,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+198,198,,['IID'],,,,Winter,winter,1.0,True,1.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+206,206,,['IID'],,,,White,green,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+214,214,,['IID'],,,,No,yes,1.0,True,3.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+222,222,,['IID'],,,,Glasses,nothing,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+230,230,,['IID'],,,,No,yes,0.3333333333333333,True,2.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+238,238,,['IID'],,,,No,yes,0.0,False,0.0,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+246,246,,['IID'],,,,Two.,1,0.0,False,0.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+254,254,,['IID'],,,,Yes,yes,1.0,True,1.75,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+262,262,,['IID'],,,,2,7,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+270,270,,['IID'],,,,Soccer,soccer,1.0,True,2.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+278,278,,['IID'],,,,White,orange,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+286,286,,['IID'],,,,No,yes,0.0,False,1.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+294,294,,['IID'],,,,No.,yes,0.0,False,1.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+302,302,,['IID'],,,,0,2,0.0,False,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+310,310,,['IID'],,,,No parking,dead end,0.0,False,0.8125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+318,318,,['IID'],,,,No,yes,1.0,True,1.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+326,326,,['IID'],,,,Balcony,skateboard,0.0,False,0.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+334,334,,['IID'],,,,A chair,seat,0.3333333333333333,True,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+342,342,,['IID'],,,,Soap,towels,0.0,False,2.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+350,350,,['IID'],,,,The ball will fly upward and then fall back down due to gravity.,up,0.0,False,0.0625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+358,358,,['IID'],,,,White,yellow,0.3333333333333333,True,0.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+366,366,,['IID'],,,,No,yes,0.0,False,2.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+374,374,,['IID'],,,,No,yes,0.0,False,2.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+382,382,,['IID'],,,,No.,no,1.0,True,2.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+390,390,,['IID'],,,,"The person appears to be standing or sitting in a relaxed position, possibly in a casual or informal setting.",brushing teeth,0.0,False,0.5625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+398,398,,['IID'],,,,IKEA,joomla,0.0,False,2.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+3,3,,['IID'],,,,No,no,1.0,True,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+11,11,,['IID'],,,,I'm bored.,he wants to be better skateboarder,0.0,False,3.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+19,19,,['IID'],,,,No,yes,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+27,27,,['IID'],,,,0,4,0.0,False,2.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+35,35,,['IID'],,,,No.,no,1.0,True,2.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+43,43,,['IID'],,,,Yes,yes,1.0,True,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+51,51,,['IID'],,,,No,yes,1.0,True,0.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+59,59,,['IID'],,,,0,10,0.0,False,1.625,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+67,67,,['IID'],,,,Chicken,donuts,0.0,False,0.4375,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+75,75,,['IID'],,,,A person,person,1.0,True,1.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+83,83,,['IID'],,,,A horse,motorcycle,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+91,91,,['IID'],,,,Basketball,skateboarding,0.0,False,0.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+99,99,,['IID'],,,,No,yes,0.0,False,4.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+107,107,,['IID'],,,,No.,no,1.0,True,2.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+115,115,,['IID'],,,,Bicycles,surfboard,0.0,False,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+123,123,,['IID'],,,,Polka dot,polka dot,1.0,True,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+131,131,,['IID'],,,,No,yes,0.0,False,0.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+139,139,,['IID'],,,,No,yes,0.3333333333333333,True,3.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+147,147,,['IID'],,,,No,no,1.0,True,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+155,155,,['IID'],,,,These are are white squares.,planes,0.0,False,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+163,163,,['IID'],,,,The cat is laying on a white surface.,suitcase,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+171,171,,['IID'],,,,No,no,1.0,True,2.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+179,179,,['IID'],,,,Trees,yes,0.0,False,2.25,436,437,391,44,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+187,187,,['IID'],,,,2,2,1.0,True,0.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+195,195,,['IID'],,,,A phone,tie,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+203,203,,['IID'],,,,German,german,1.0,True,0.5,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+211,211,,['IID'],,,,For electrical transmission and distribution.,electricity,0.0,False,0.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+219,219,,['IID'],,,,Kalamata,black,0.0,False,0.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+227,227,,['IID'],,,,Brown,black,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+235,235,,['IID'],,,,No,yes,0.3333333333333333,True,1.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+243,243,,['IID'],,,,No,no,1.0,True,0.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+251,251,,['IID'],,,,White,blue,0.0,False,1.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+259,259,,['IID'],,,,No,no,1.0,True,0.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+267,267,,['IID'],,,,White,black,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+275,275,,['IID'],,,,No parking.,stop,0.0,False,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+283,283,,['IID'],,,,A white circle.,bench,0.0,False,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+291,291,,['IID'],,,,No,no,1.0,True,2.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+299,299,,['IID'],,,,No,yes,0.0,False,4.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+307,307,,['IID'],,,,No,no,1.0,True,0.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+315,315,,['IID'],,,,Green,green,1.0,True,3.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+323,323,,['IID'],,,,Closed,open,0.0,False,2.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+331,331,,['IID'],,,,Red,red,1.0,True,0.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+339,339,,['IID'],,,,No,yes,0.0,False,0.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+347,347,,['IID'],,,,White,gray and white,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+355,355,,['IID'],,,,No,yes,0.0,False,3.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+363,363,,['IID'],,,,Yes,no,0.6666666666666666,True,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+371,371,,['IID'],,,,chair,floor,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+379,379,,['IID'],,,,Beach,frisbee,1.0,True,0.0625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+387,387,,['IID'],,,,No,no,1.0,True,1.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+395,395,,['IID'],,,,No,no,1.0,True,6.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+4,4,,['IID'],,,,No,no,1.0,True,0.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+12,12,,['IID'],,,,No,no,1.0,True,3.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+20,20,,['IID'],,,,"They
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+ addCriterion
+The
+
+
+
+ addCriterion
+The
+
+",posing,0.0,False,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+28,28,,['IID'],,,,New York Yankees,none,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+36,36,,['IID'],,,,No,yes,1.0,True,1.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+44,44,,['IID'],,,,Food,tea,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+52,52,,['IID'],,,,Bananas,raspberry,0.0,False,0.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+60,60,,['IID'],,,,No.,no,1.0,True,3.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+68,68,,['IID'],,,,Blue,blue,1.0,True,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+76,76,,['IID'],,,,Captain America,applet,0.0,False,0.6875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+84,84,,['IID'],,,,No,yes,1.0,True,3.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+92,92,,['IID'],,,,Yes.,yes,1.0,True,0.0,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+100,100,,['IID'],,,,No,no,1.0,True,3.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+108,108,,['IID'],,,,Bathroom,bathroom,1.0,True,1.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+116,116,,['IID'],,,,Pepperoni,zucchini,0.0,False,1.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+124,124,,['IID'],,,,Winter,winter,1.0,True,0.5,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+132,132,,['IID'],,,,4,5,0.0,False,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+140,140,,['IID'],,,,No,no,1.0,True,3.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+148,148,,['IID'],,,,Yes,yes,1.0,True,2.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+156,156,,['IID'],,,,Up,up,1.0,True,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+164,164,,['IID'],,,,Blue and white,black and green,0.0,False,1.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+172,172,,['IID'],,,,A book,wallet,0.0,False,1.875,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+180,180,,['IID'],,,,White,red,0.0,False,0.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+188,188,,['IID'],,,,No,yes,0.0,False,1.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+196,196,,['IID'],,,,Sautéed,grilled,0.0,False,0.625,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+204,204,,['IID'],,,,No,yes,0.0,False,3.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+212,212,,['IID'],,,,No,yes,0.0,False,2.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+220,220,,['IID'],,,,No,yes,0.0,False,2.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+228,228,,['IID'],,,,Two cats.,nothing,0.0,False,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+236,236,,['IID'],,,,Birds,branches,0.0,False,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+244,244,,['IID'],,,,Morning,morning,1.0,True,1.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+252,252,,['IID'],,,,No,no,1.0,True,2.0,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+260,260,,['IID'],,,,Red,black,0.0,False,1.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+268,268,,['IID'],,,,White,yellow,0.0,False,1.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+276,276,,['IID'],,,,Train,bus,0.0,False,0.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+284,284,,['IID'],,,,Woman,woman,1.0,True,0.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+292,292,,['IID'],,,,No,yes,0.0,False,1.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+300,300,,['IID'],,,,Parchment paper,paper,0.3333333333333333,True,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+308,308,,['IID'],,,,Bathroom,bathroom,1.0,True,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+316,316,,['IID'],,,,A red flag,logo,0.0,False,0.1875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+324,324,,['IID'],,,,White,black,0.0,False,0.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+332,332,,['IID'],,,,No,yes,0.0,False,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+340,340,,['IID'],,,,Right,left,0.0,False,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+348,348,,['IID'],,,,2,3,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+356,356,,['IID'],,,,Black and white,black and white,1.0,True,3.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+364,364,,['IID'],,,,Dog,cat,0.0,False,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+372,372,,['IID'],,,,Breakfast,dinner,0.0,False,1.25,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+380,380,,['IID'],,,,Trees.,giraffes,0.0,False,2.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+388,388,,['IID'],,,,No,no,1.0,True,5.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+396,396,,['IID'],,,,Swim,fly kite,0.0,False,2.5625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+0,0,,['IID'],,,,Blue,gray,0.3333333333333333,True,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+8,8,,['IID'],,,,0,2,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+16,16,,['IID'],,,,Rice,tomatoes,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+24,24,,['IID'],,,,1,2,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+32,32,,['IID'],,,,Yes.,no,0.3333333333333333,True,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+40,40,,['IID'],,,,Pizza,cake,0.0,False,1.0625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+48,48,,['IID'],,,,No,no,1.0,True,1.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+56,56,,['IID'],,,,The photographer's identity cannot be determined from the image provided.,photographer,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+64,64,,['IID'],,,,No,yes,0.3333333333333333,True,4.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+72,72,,['IID'],,,,The woman is looking up.,phone,0.0,False,2.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+80,80,,['IID'],,,,Unknown,northline,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+88,88,,['IID'],,,,clouds,kites,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+96,96,,['IID'],,,,Dog,elephant,0.0,False,0.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+104,104,,['IID'],,,,Flowers,flowers,1.0,True,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+112,112,,['IID'],,,,0,2,0.3333333333333333,True,1.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+120,120,,['IID'],,,,3,5,0.0,False,0.625,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+128,128,,['IID'],,,,0,2,0.3333333333333333,True,1.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+136,136,,['IID'],,,,Wet,wet,1.0,True,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+144,144,,['IID'],,,,Clothing,souvenirs,0.0,False,0.625,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+152,152,,['IID'],,,,Cross-country skiing,cross country,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+160,160,,['IID'],,,,No,no,1.0,True,2.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+168,168,,['IID'],,,,No.,yes,1.0,True,1.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+176,176,,['IID'],,,,"The reflection shows only one zebra because it is a mirror image, and mirrors reflect what is directly in front of them.",angle of picture,0.0,False,0.875,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+184,184,,['IID'],,,,No,yes,0.3333333333333333,True,2.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+192,192,,['IID'],,,,The sun.,sun,1.0,True,0.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+200,200,,['IID'],,,,No,no,1.0,True,3.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+208,208,,['IID'],,,,No.,no,1.0,True,2.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+216,216,,['IID'],,,,A phone.,scissors,0.0,False,2.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+224,224,,['IID'],,,,1,3,0.0,False,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+232,232,,['IID'],,,,A phone,phone,1.0,True,1.0625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+240,240,,['IID'],,,,Yes,yes,1.0,True,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+248,248,,['IID'],,,,Main Street,york,0.0,False,1.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+256,256,,['IID'],,,,Iron,iron,0.6666666666666666,True,1.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+264,264,,['IID'],,,,0,1,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+272,272,,['IID'],,,,No,yes,0.0,False,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+280,280,,['IID'],,,,4,4,1.0,True,1.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+288,288,,['IID'],,,,0,1,0.0,False,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+296,296,,['IID'],,,,White,white,1.0,True,2.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+304,304,,['IID'],,,,White,gray,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+312,312,,['IID'],,,,Yes,no,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+320,320,,['IID'],,,,No,no,1.0,True,1.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+328,328,,['IID'],,,,Yes,yes,1.0,True,0.0625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+336,336,,['IID'],,,,No,no,1.0,True,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+344,344,,['IID'],,,,No,yes,0.6666666666666666,True,3.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+352,352,,['IID'],,,,No,yes,1.0,True,0.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+360,360,,['IID'],,,,A cane,handle,0.0,False,2.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+368,368,,['IID'],,,,1,2,0.0,False,0.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+376,376,,['IID'],,,,No,no,1.0,True,2.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+384,384,,['IID'],,,,Male,female,1.0,True,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+392,392,,['IID'],,,,The man is standing.,flying kite,0.0,False,2.3125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+405,405,,['IID'],,,,Fork,fork,1.0,True,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+413,413,,['IID'],,,,No,yes,0.0,False,0.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+421,421,,['IID'],,,,White,white,1.0,True,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+429,429,,['IID'],,,,Left hand.,left,0.0,False,1.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+437,437,,['IID'],,,,No,no,1.0,True,4.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+445,445,,['IID'],,,,No,yes,0.6666666666666666,True,2.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+453,453,,['IID'],,,,No,yes,0.3333333333333333,True,0.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+461,461,,['IID'],,,,No,yes,0.3333333333333333,True,1.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+469,469,,['IID'],,,,A tail.,bird,0.0,False,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+477,477,,['IID'],,,,Two,2,1.0,True,0.875,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+485,485,,['IID'],,,,No.,no,1.0,True,3.375,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+493,493,,['IID'],,,,Mirror,mirror,1.0,True,1.625,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+501,501,,['IID'],,,,Square,round,0.0,False,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+509,509,,['IID'],,,,Broccoli,cauliflower,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+517,517,,['IID'],,,,White,red and white,0.0,False,2.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+525,525,,['IID'],,,,No,no,1.0,True,0.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+533,533,,['IID'],,,,No,no,1.0,True,2.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+541,541,,['IID'],,,,"Cold air can't hold
+ addCriterion
+The image you provided does not contain any it is so cold, but it is so cold.",winter,0.0,False,0.125,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+549,549,,['IID'],,,,None,fork,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+557,557,,['IID'],,,,The player missed the shot.,hit,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+565,565,,['IID'],,,,Grass,asparagus,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+573,573,,['IID'],,,,No,yes,0.0,False,6.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+581,581,,['IID'],,,,Behind him,down,0.0,False,0.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+589,589,,['IID'],,,,The cat is sleeping.,sleeping,0.0,False,3.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+597,597,,['IID'],,,,This is a sailboat.,sailboat,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+605,605,,['IID'],,,,Nowhere.,background,0.0,False,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+613,613,,['IID'],,,,Whistles,candle,0.0,False,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+621,621,,['IID'],,,,Silver,silver,1.0,True,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+629,629,,['IID'],,,,No.,no,1.0,True,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+637,637,,['IID'],,,,A basket,basket,1.0,True,0.75,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+645,645,,['IID'],,,,White,white,1.0,True,2.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+653,653,,['IID'],,,,"The ad on the bus is for ""The Great Escape.""",wwwbuseireannie,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+661,661,,['IID'],,,,No,no,1.0,True,1.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+669,669,,['IID'],,,,Concrete,clay,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+677,677,,['IID'],,,,No,yes,0.6666666666666666,True,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+685,685,,['IID'],,,,No,no,1.0,True,1.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+693,693,,['IID'],,,,0,1,0.0,False,1.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+701,701,,['IID'],,,,No,no,1.0,True,2.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+709,709,,['IID'],,,,2,4,0.3333333333333333,True,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+717,717,,['IID'],,,,nothing,cat,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+725,725,,['IID'],,,,3,1,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+733,733,,['IID'],,,,No,no,1.0,True,2.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+741,741,,['IID'],,,,The man is standing.,petting dog,0.0,False,2.3125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+749,749,,['IID'],,,,2,1,0.0,False,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+757,757,,['IID'],,,,He is a chef.,parking meter repair,0.0,False,1.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+765,765,,['IID'],,,,No,no,1.0,True,4.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+773,773,,['IID'],,,,No,no,1.0,True,2.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+781,781,,['IID'],,,,White,white,1.0,True,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+789,789,,['IID'],,,,0,1,0.0,False,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+797,797,,['IID'],,,,White,white,1.0,True,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+406,406,,['IID'],,,,Teddy Roosevelt,child,0.0,False,1.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+414,414,,['IID'],,,,2,5,0.0,False,0.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+422,422,,['IID'],,,,No,yes,1.0,True,2.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+430,430,,['IID'],,,,White,blue,0.3333333333333333,True,0.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+438,438,,['IID'],,,,No,no,1.0,True,7.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+446,446,,['IID'],,,,0,4,0.0,False,1.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+454,454,,['IID'],,,,Blue,black,0.0,False,0.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+462,462,,['IID'],,,,Brown,brown,1.0,True,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+470,470,,['IID'],,,,0,3,0.3333333333333333,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+478,478,,['IID'],,,,No,yes,0.0,False,3.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+486,486,,['IID'],,,,SpongeBob SquarePants,cat,0.0,False,1.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+494,494,,['IID'],,,,Seeds,fish,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+502,502,,['IID'],,,,No,yes,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+510,510,,['IID'],,,,The umbrella is red and white.,black and white,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+518,518,,['IID'],,,,Nowhere,ground,0.0,False,0.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+526,526,,['IID'],,,,No,yes,0.0,False,2.0,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+534,534,,['IID'],,,,The eyes are black.,apples,0.0,False,0.6875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+542,542,,['IID'],,,,Yes.,yes,1.0,True,0.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+550,550,,['IID'],,,,2,2,1.0,True,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+558,558,,['IID'],,,,No,yes,1.0,True,1.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+566,566,,['IID'],,,,White,blue,0.0,False,0.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+574,574,,['IID'],,,,White,green,0.0,False,2.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+582,582,,['IID'],,,,Grass,grass,1.0,True,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+590,590,,['IID'],,,,90 degrees,right,0.0,False,1.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+598,598,,['IID'],,,,0,2,0.0,False,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+606,606,,['IID'],,,,Asian,white,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+614,614,,['IID'],,,,6,6,1.0,True,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+622,622,,['IID'],,,,Shoes,nothing,0.0,False,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+630,630,,['IID'],,,,No,yes,0.0,False,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+638,638,,['IID'],,,,Black,brown,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+646,646,,['IID'],,,,White,red,0.0,False,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+654,654,,['IID'],,,,No,no,1.0,True,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+662,662,,['IID'],,,,Nintendo Switch,wii,0.0,False,1.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+670,670,,['IID'],,,,Red,red,1.0,True,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+678,678,,['IID'],,,,No,no,1.0,True,2.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+686,686,,['IID'],,,,Pizza,sandwich,0.0,False,0.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+694,694,,['IID'],,,,Synthetic,synthetic,1.0,True,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+702,702,,['IID'],,,,No,no,1.0,True,3.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+710,710,,['IID'],,,,3:00 PM,8:00,0.0,False,0.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+718,718,,['IID'],,,,In the kitchen.,taking picture,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+726,726,,['IID'],,,,No,no,1.0,True,2.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+734,734,,['IID'],,,,No,no,1.0,True,2.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+742,742,,['IID'],,,,No,no,1.0,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+750,750,,['IID'],,,,Car,elephant,0.0,False,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+758,758,,['IID'],,,,Dog,cat,0.0,False,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+766,766,,['IID'],,,,Morning,evening,0.3333333333333333,True,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+774,774,,['IID'],,,,The baby sheep is standing and looking to the side.,standing,0.0,False,3.6875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+782,782,,['IID'],,,,Yes.,yes,1.0,True,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+790,790,,['IID'],,,,Morning,night,0.0,False,1.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+798,798,,['IID'],,,,Baseball bat,remote,0.0,False,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+407,407,,['IID'],,,,No,yes,0.0,False,0.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+415,415,,['IID'],,,,Yes.,no,0.0,False,1.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+423,423,,['IID'],,,,A ladder,cows,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+431,431,,['IID'],,,,No,no,1.0,True,8.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+439,439,,['IID'],,,,0,4,0.0,False,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+447,447,,['IID'],,,,On the stove.,counter,0.0,False,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+455,455,,['IID'],,,,Yes.,yes,1.0,True,4.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+463,463,,['IID'],,,,Brown,white,0.3333333333333333,True,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+471,471,,['IID'],,,,Bear,human,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+479,479,,['IID'],,,,Yellow,no flowers,0.0,False,0.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+487,487,,['IID'],,,,1,2,0.0,False,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+495,495,,['IID'],,,,0,0,1.0,True,0.125,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+503,503,,['IID'],,,,The bikes are on a white background.,platform,0.0,False,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+511,511,,['IID'],,,,A phone,cell phone,1.0,True,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+519,519,,['IID'],,,,No,no,1.0,True,1.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+527,527,,['IID'],,,,A necklace.,necklace,1.0,True,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+535,535,,['IID'],,,,On the counter,on sidewalk,0.0,False,0.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+543,543,,['IID'],,,,On the table.,table,0.0,False,1.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+551,551,,['IID'],,,,No,yes,0.0,False,2.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+559,559,,['IID'],,,,No,no,1.0,True,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+567,567,,['IID'],,,,Plastic wrap,plastic,0.0,False,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+575,575,,['IID'],,,,No,no,1.0,True,2.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+583,583,,['IID'],,,,0,2,0.0,False,1.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+591,591,,['IID'],,,,White,white,1.0,True,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+599,599,,['IID'],,,,0,1,0.0,False,1.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+607,607,,['IID'],,,,In the background.,in street,0.0,False,0.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+615,615,,['IID'],,,,No,no,1.0,True,2.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+623,623,,['IID'],,,,"Horseback riding on water is an adventurous activity, often for leisure or sport.",pulling something,0.0,False,0.0,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+631,631,,['IID'],,,,1,1,1.0,True,0.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+639,639,,['IID'],,,,A lamp.,headphones,0.0,False,0.625,436,437,391,44,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+647,647,,['IID'],,,,Morning,afternoon,0.0,False,0.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+655,655,,['IID'],,,,A bag,cup,0.0,False,0.125,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+663,663,,['IID'],,,,No,no,1.0,True,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+671,671,,['IID'],,,,No,no,1.0,True,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+679,679,,['IID'],,,,A kite.,oxygen,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+687,687,,['IID'],,,,No,yes,0.0,False,1.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+695,695,,['IID'],,,,Hair dryer,control,0.0,False,1.0,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+703,703,,['IID'],,,,No,no,1.0,True,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+711,711,,['IID'],,,,Wooden,wood,0.6666666666666666,True,1.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+719,719,,['IID'],,,,Green,brown,0.0,False,2.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+727,727,,['IID'],,,,Electricity,coal,0.3333333333333333,True,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+735,735,,['IID'],,,,Solid white,black and white scenes,0.0,False,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+743,743,,['IID'],,,,A kite.,kite,1.0,True,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+751,751,,['IID'],,,,A kite,airplane,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+759,759,,['IID'],,,,Bathroom,kitchen,0.0,False,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+767,767,,['IID'],,,,2,2,1.0,True,0.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+775,775,,['IID'],,,,Nowhere.,on keyboard,0.0,False,1.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+783,783,,['IID'],,,,No,yes,0.0,False,5.0,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+791,791,,['IID'],,,,No,yes,1.0,True,1.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+799,799,,['IID'],,,,2,1,0.3333333333333333,True,0.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+402,402,,['IID'],,,,White,white,1.0,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+410,410,,['IID'],,,,No,yes,0.0,False,4.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+418,418,,['IID'],,,,A refrigerator.,appliances,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+426,426,,['IID'],,,,No,yes,0.0,False,2.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+434,434,,['IID'],,,,A phone.,banana peel,0.0,False,1.6875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+442,442,,['IID'],,,,"A, B, C",ty,0.0,False,0.5625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+450,450,,['IID'],,,,2,11,0.0,False,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+458,458,,['IID'],,,,0,1,0.0,False,2.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+466,466,,['IID'],,,,18 feet,12 feet,0.3333333333333333,True,0.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+474,474,,['IID'],,,,2,3,0.3333333333333333,True,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+482,482,,['IID'],,,,STOP,beer,0.0,False,0.0,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+490,490,,['IID'],,,,Brown,brown,1.0,True,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+498,498,,['IID'],,,,Eating.,sewing,0.0,False,1.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+506,506,,['IID'],,,,On the table.,in sandwich,0.0,False,0.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+514,514,,['IID'],,,,Basketball,skiing,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+522,522,,['IID'],,,,No,no,1.0,True,2.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+530,530,,['IID'],,,,Basketball,frisbee,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+538,538,,['IID'],,,,Yes,yes,1.0,True,0.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+546,546,,['IID'],,,,Duck,puffin,0.6666666666666666,True,0.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+554,554,,['IID'],,,,Two,1,0.3333333333333333,True,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+562,562,,['IID'],,,,No.,yes,0.0,False,3.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+570,570,,['IID'],,,,Yes,no,0.6666666666666666,True,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+578,578,,['IID'],,,,The boy is standing.,sitting,0.0,False,2.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+586,586,,['IID'],,,,No,yes,1.0,True,1.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+594,594,,['IID'],,,,0,1,0.3333333333333333,True,1.25,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+602,602,,['IID'],,,,Yes.,yes,1.0,True,2.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+610,610,,['IID'],,,,There are no animals in the image.,elephant,0.0,False,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+618,618,,['IID'],,,,A toy airplane.,racket,0.0,False,2.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+626,626,,['IID'],,,,No,yes,0.3333333333333333,True,1.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+634,634,,['IID'],,,,No,no,1.0,True,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+642,642,,['IID'],,,,Dog,giraffe,0.0,False,0.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+650,650,,['IID'],,,,Chair,log,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+658,658,,['IID'],,,,No,yes,1.0,True,2.5,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+666,666,,['IID'],,,,No,no,1.0,True,3.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+674,674,,['IID'],,,,No,no,1.0,True,2.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+682,682,,['IID'],,,,No,no,1.0,True,1.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+690,690,,['IID'],,,,0,2,0.0,False,0.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+698,698,,['IID'],,,,White,gray,0.0,False,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+706,706,,['IID'],,,,For sun protection.,soldiers,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+714,714,,['IID'],,,,woman,man,0.0,False,0.125,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+722,722,,['IID'],,,,0,1,0.6666666666666666,True,0.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+730,730,,['IID'],,,,White,blue,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+738,738,,['IID'],,,,White,blue,1.0,True,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+746,746,,['IID'],,,,The dog on the left side is wearing the blue collar.,one on left,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+754,754,,['IID'],,,,No,no,1.0,True,2.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+762,762,,['IID'],,,,No,no,1.0,True,2.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+770,770,,['IID'],,,,Person A,woman,0.0,False,3.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+778,778,,['IID'],,,,Concrete,rocks,0.0,False,2.5,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+786,786,,['IID'],,,,No.,no,1.0,True,0.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+794,794,,['IID'],,,,No,no,1.0,True,3.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+401,401,,['IID'],,,,0,3,0.0,False,0.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+409,409,,['IID'],,,,No.,no,1.0,True,5.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+417,417,,['IID'],,,,No,yes,0.0,False,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+425,425,,['IID'],,,,2,3,0.0,False,0.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+433,433,,['IID'],,,,White,yellow,0.3333333333333333,True,0.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+441,441,,['IID'],,,,No,yes,1.0,True,2.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+449,449,,['IID'],,,,Yes.,no,0.3333333333333333,True,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+457,457,,['IID'],,,,Sawing wood,talking on phone,0.0,False,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+465,465,,['IID'],,,,Yes.,yes,1.0,True,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+473,473,,['IID'],,,,The man is standing on his skateboard.,riding,0.0,False,2.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+481,481,,['IID'],,,,Yes.,yes,1.0,True,3.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+489,489,,['IID'],,,,No,no,1.0,True,1.75,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+497,497,,['IID'],,,,White,red,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+505,505,,['IID'],,,,No,yes,0.3333333333333333,True,5.75,436,437,391,44,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+513,513,,['IID'],,,,No,yes,0.3333333333333333,True,1.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+521,521,,['IID'],,,,No,yes,0.0,False,3.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+529,529,,['IID'],,,,No,yes,0.3333333333333333,True,2.75,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+537,537,,['IID'],,,,No,no,1.0,True,2.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+545,545,,['IID'],,,,No,no,1.0,True,3.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+553,553,,['IID'],,,,No,yes,0.0,False,5.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+561,561,,['IID'],,,,No,yes,0.0,False,1.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+569,569,,['IID'],,,,A horse,skateboard,0.0,False,0.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+577,577,,['IID'],,,,No,no,1.0,True,2.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+585,585,,['IID'],,,,No,yes,0.3333333333333333,True,0.625,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+593,593,,['IID'],,,,No,no,1.0,True,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+601,601,,['IID'],,,,"The man with the yellow shirt has his arm raised, possibly waving or gesturinging.",nothing,0.0,False,0.625,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+609,609,,['IID'],,,,No,no,1.0,True,2.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+617,617,,['IID'],,,,The Chees,purple tiger,0.0,False,0.5,443,444,391,51,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+625,625,,['IID'],,,,No,no,1.0,True,3.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+633,633,,['IID'],,,,2,3,1.0,True,1.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+641,641,,['IID'],,,,No,no,1.0,True,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+649,649,,['IID'],,,,No.,yes,0.3333333333333333,True,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+657,657,,['IID'],,,,A bouquet of flowers,flags,0.0,False,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+665,665,,['IID'],,,,2,1,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+673,673,,['IID'],,,,White,red,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+681,681,,['IID'],,,,"This image appears to be a blank white space, which does not provide any the location or context of where it was taken.",living room,0.0,False,1.9375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+689,689,,['IID'],,,,No,yes,0.0,False,1.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+697,697,,['IID'],,,,Sunny,cloudy,0.0,False,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+705,705,,['IID'],,,,The person on the right.,man,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+713,713,,['IID'],,,,No,no,1.0,True,2.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+721,721,,['IID'],,,,No.,no,1.0,True,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+729,729,,['IID'],,,,Blue,blue,1.0,True,0.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+737,737,,['IID'],,,,Yes,no,1.0,True,1.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+745,745,,['IID'],,,,No,no,1.0,True,1.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+753,753,,['IID'],,,,Breakfast,breakfast,1.0,True,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+761,761,,['IID'],,,,"The items above the clock face are the hour and minute hands, which indicate the time.",vents,0.0,False,0.0,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+769,769,,['IID'],,,,Blue,orange,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+777,777,,['IID'],,,,Concrete,stone,0.3333333333333333,True,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+785,785,,['IID'],,,,0,13,0.0,False,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+793,793,,['IID'],,,,No.,no,1.0,True,2.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+403,403,,['IID'],,,,No,yes,1.0,True,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+411,411,,['IID'],,,,No,yes,0.0,False,0.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+419,419,,['IID'],,,,No,no,1.0,True,2.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+427,427,,['IID'],,,,A phone.,napkin,1.0,True,2.4375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+435,435,,['IID'],,,,No,no,1.0,True,0.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+443,443,,['IID'],,,,Birthday Party,tea party,0.0,False,0.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+451,451,,['IID'],,,,The person is no longer in the picture.,fell,0.0,False,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+459,459,,['IID'],,,,No,no,1.0,True,2.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+467,467,,['IID'],,,,0,20,0.0,False,2.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+475,475,,['IID'],,,,White,white,1.0,True,1.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+483,483,,['IID'],,,,No,yes,0.3333333333333333,True,0.25,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+491,491,,['IID'],,,,White,brown,1.0,True,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+499,499,,['IID'],,,,Yes,no,1.0,True,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+507,507,,['IID'],,,,No,yes,1.0,True,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+515,515,,['IID'],,,,Blinds,blinds,1.0,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+523,523,,['IID'],,,,No,no,1.0,True,2.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+531,531,,['IID'],,,,Dog,elephant,0.0,False,0.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+539,539,,['IID'],,,,No,no,1.0,True,0.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+547,547,,['IID'],,,,Left hand,left,0.0,False,0.25,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+555,555,,['IID'],,,,1,3,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+563,563,,['IID'],,,,Nike,nike,1.0,True,4.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+571,571,,['IID'],,,,To keep warm in cold climates.,cold,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+579,579,,['IID'],,,,No,no,1.0,True,1.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+587,587,,['IID'],,,,Blue,orange,0.0,False,0.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+595,595,,['IID'],,,,No,yes,0.3333333333333333,True,2.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+603,603,,['IID'],,,,Coffee,cheese,0.0,False,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+611,611,,['IID'],,,,Yes.,yes,1.0,True,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+619,619,,['IID'],,,,Winter,summer,0.0,False,1.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+627,627,,['IID'],,,,J.K. Rowling,no book,0.0,False,1.3125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+635,635,,['IID'],,,,No,no,1.0,True,0.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+643,643,,['IID'],,,,A phone,ski poles,0.0,False,2.375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+651,651,,['IID'],,,,"C
+
+ addCriterion
+The image provided does not contain any
+ addCriterion
+any text or visual elements that would allow for identifying what a character might be advertising.",yahoo,0.0,False,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+659,659,,['IID'],,,,Yes.,yes,1.0,True,1.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+667,667,,['IID'],,,,A light fixture.,lights,0.0,False,1.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+675,675,,['IID'],,,,A picture,measuring cup,0.0,False,0.6875,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+683,683,,['IID'],,,,No,no,1.0,True,3.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+691,691,,['IID'],,,,No,no,1.0,True,2.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+699,699,,['IID'],,,,No,yes,1.0,True,3.375,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+707,707,,['IID'],,,,1,4,1.0,True,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+715,715,,['IID'],,,,Real estate,subway,0.0,False,0.0625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+723,723,,['IID'],,,,No.,yes,0.3333333333333333,True,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+731,731,,['IID'],,,,Plaid,none,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+739,739,,['IID'],,,,No,yes,0.0,False,1.625,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+747,747,,['IID'],,,,Tile,wood,0.0,False,0.125,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+755,755,,['IID'],,,,United States,usa,0.0,False,0.0625,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+763,763,,['IID'],,,,A cigarette,hot dog,0.0,False,2.875,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+771,771,,['IID'],,,,Basketball,none,0.0,False,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+779,779,,['IID'],,,,No,no,1.0,True,0.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+787,787,,['IID'],,,,No,no,1.0,True,3.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+795,795,,['IID'],,,,The girl is standing.,eating,0.0,False,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+400,400,,['IID'],,,,2,2,1.0,True,0.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+408,408,,['IID'],,,,Playing guitar.,flying kite,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+416,416,,['IID'],,,,A chair,floor,0.0,False,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+424,424,,['IID'],,,,No,yes,0.3333333333333333,True,2.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+432,432,,['IID'],,,,The Shawshank Redemption,0,0.0,False,2.3125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+440,440,,['IID'],,,,No,yes,0.6666666666666666,True,1.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+448,448,,['IID'],,,,Wolf,bear,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+456,456,,['IID'],,,,0,2,0.0,False,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+464,464,,['IID'],,,,No,no,1.0,True,1.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+472,472,,['IID'],,,,No,no,1.0,True,4.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+480,480,,['IID'],,,,The person on the left side of the image is staring down at the table.,man with hat,0.0,False,0.375,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+488,488,,['IID'],,,,No,no,1.0,True,1.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+496,496,,['IID'],,,,0,1,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+504,504,,['IID'],,,,Yes,yes,1.0,True,1.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+512,512,,['IID'],,,,5,1,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+520,520,,['IID'],,,,Left paw,0,0.0,False,0.625,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+528,528,,['IID'],,,,No,no,1.0,True,1.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+536,536,,['IID'],,,,Apple,orange,0.0,False,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+544,544,,['IID'],,,,Closed,open,0.0,False,0.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+552,552,,['IID'],,,,2,3,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+560,560,,['IID'],,,,1,12,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+568,568,,['IID'],,,,On the counter,on table,0.0,False,0.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+576,576,,['IID'],,,,0,9,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+584,584,,['IID'],,,,Bob,long,0.0,False,0.0,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+592,592,,['IID'],,,,1,4,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+600,600,,['IID'],,,,"Pothosos
+ addCriterion
+The image shows a potted plant placed on top of a refrigerator.",none,0.0,False,0.8125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+608,608,,['IID'],,,,Police cars,motorcycles,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+616,616,,['IID'],,,,No,no,1.0,True,3.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+624,624,,['IID'],,,,The background is white.,train,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+632,632,,['IID'],,,,No,no,1.0,True,1.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+640,640,,['IID'],,,,No.,yes,1.0,True,3.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+648,648,,['IID'],,,,No,no,1.0,True,1.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+656,656,,['IID'],,,,No,no,1.0,True,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+664,664,,['IID'],,,,White,white,1.0,True,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+672,672,,['IID'],,,,Blue,black,0.0,False,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+680,680,,['IID'],,,,Elephant,elephant,1.0,True,0.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+688,688,,['IID'],,,,Pizza,pizza,1.0,True,0.3125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+696,696,,['IID'],,,,Spanish,chinese,0.0,False,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+704,704,,['IID'],,,,White,black,0.0,False,1.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+712,712,,['IID'],,,,No,no,1.0,True,3.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+720,720,,['IID'],,,,No,no,1.0,True,1.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+728,728,,['IID'],,,,0,6,0.0,False,0.75,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+736,736,,['IID'],,,,No,yes,0.0,False,1.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+744,744,,['IID'],,,,No,yes,0.3333333333333333,True,2.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+752,752,,['IID'],,,,No,yes,0.0,False,2.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+760,760,,['IID'],,,,Closed,open,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+768,768,,['IID'],,,,a horse,scooter,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+776,776,,['IID'],,,,Yes.,yes,1.0,True,0.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+784,784,,['IID'],,,,A fish.,bear,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+792,792,,['IID'],,,,No,no,1.0,True,3.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+404,404,,['IID'],,,,No.,no,1.0,True,0.125,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+412,412,,['IID'],,,,No.,yes,1.0,True,1.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+420,420,,['IID'],,,,"C
+
+ addCriterion
+The image appears to be a blank white background with no visible text, logos, or identifiable elements that can indicate which team the person in question might be associated with.",detroit tigers,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+428,428,,['IID'],,,,iPhone,android,0.0,False,1.875,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+436,436,,['IID'],,,,No,no,1.0,True,4.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+444,444,,['IID'],,,,High heels,sneakers,0.0,False,0.625,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+452,452,,['IID'],,,,No,yes,0.0,False,2.375,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+460,460,,['IID'],,,,Unknown,man,0.3333333333333333,True,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+468,468,,['IID'],,,,Banners,wii controllers,0.0,False,0.1875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+476,476,,['IID'],,,,No,yes,1.0,True,2.25,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+484,484,,['IID'],,,,Purple,purple,1.0,True,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+492,492,,['IID'],,,,A backpack,cake,0.0,False,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+500,500,,['IID'],,,,White,red,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+508,508,,['IID'],,,,Dog,elephant,0.0,False,0.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+516,516,,['IID'],,,,Yes.,yes,1.0,True,0.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+524,524,,['IID'],,,,Yes.,no,0.6666666666666666,True,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+532,532,,['IID'],,,,No,no,1.0,True,4.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+540,540,,['IID'],,,,Playing chess.,playing video games,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+548,548,,['IID'],,,,Airplane,kites,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+556,556,,['IID'],,,,A toy mouse.,shoe,0.0,False,1.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+564,564,,['IID'],,,,Lane marking,none,0.0,False,1.0625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+572,572,,['IID'],,,,Chess,soccer,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+580,580,,['IID'],,,,No,no,1.0,True,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+588,588,,['IID'],,,,0,2,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+596,596,,['IID'],,,,Delta Air Lines,british airways,0.0,False,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+604,604,,['IID'],,,,0,3,0.0,False,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+612,612,,['IID'],,,,indoor,cave,0.0,False,0.625,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+620,620,,['IID'],,,,No,yes,1.0,True,2.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+628,628,,['IID'],,,,Nowhere.,plate,0.0,False,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+636,636,,['IID'],,,,0,5,0.0,False,2.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+644,644,,['IID'],,,,No,yes,0.6666666666666666,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+652,652,,['IID'],,,,No,no,1.0,True,1.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+660,660,,['IID'],,,,Banners,pizza,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+668,668,,['IID'],,,,Fetch,frisbee,0.3333333333333333,True,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+676,676,,['IID'],,,,White,blue,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+684,684,,['IID'],,,,No,yes,1.0,True,2.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+692,692,,['IID'],,,,blocks,frisbee,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+700,700,,['IID'],,,,"They
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+ addCriterion
+The
+
+",snowboard,0.0,False,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+708,708,,['IID'],,,,For comfort and shade.,resting,0.0,False,0.375,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+716,716,,['IID'],,,,No,yes,0.0,False,1.625,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+724,724,,['IID'],,,,10 feet,very,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+732,732,,['IID'],,,,White,white,1.0,True,2.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+740,740,,['IID'],,,,Magic trick,jump,0.0,False,0.1875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+748,748,,['IID'],,,,White,red,0.0,False,3.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+756,756,,['IID'],,,,No.,yes,0.0,False,0.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+764,764,,['IID'],,,,0,1,0.0,False,1.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+772,772,,['IID'],,,,Tile,tile,1.0,True,0.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+780,780,,['IID'],,,,Yes.,no,0.6666666666666666,True,0.25,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+788,788,,['IID'],,,,No,no,1.0,True,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+796,796,,['IID'],,,,On the train.,engine,0.0,False,0.0625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+806,806,,['IID'],,,,No,no,1.0,True,1.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+814,814,,['IID'],,,,No,no,1.0,True,1.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+822,822,,['IID'],,,,No,yes,0.0,False,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+830,830,,['IID'],,,,White,orange,0.0,False,2.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+838,838,,['IID'],,,,Yes.,no,0.0,False,1.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+846,846,,['IID'],,,,No.,yes,1.0,True,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+854,854,,['IID'],,,,No,yes,0.3333333333333333,True,2.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+862,862,,['IID'],,,,4,1,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+870,870,,['IID'],,,,No,no,1.0,True,1.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+878,878,,['IID'],,,,White,black,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+886,886,,['IID'],,,,Winter,winter,1.0,True,1.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+894,894,,['IID'],,,,No,yes,0.3333333333333333,True,3.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+902,902,,['IID'],,,,1,1,1.0,True,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+910,910,,['IID'],,,,No,yes,0.3333333333333333,True,5.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+918,918,,['IID'],,,,Goggles,glasses,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+926,926,,['IID'],,,,No,yes,0.0,False,1.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+934,934,,['IID'],,,,2,2,1.0,True,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+942,942,,['IID'],,,,No,no,1.0,True,3.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+950,950,,['IID'],,,,Rural,urban,0.0,False,1.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+958,958,,['IID'],,,,No,no,1.0,True,1.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+966,966,,['IID'],,,,No,no,1.0,True,3.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+974,974,,['IID'],,,,No,yes,0.0,False,4.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+982,982,,['IID'],,,,Yes,no,0.0,False,2.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+990,990,,['IID'],,,,The sky.,surfboard,0.0,False,2.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+998,998,,['IID'],,,,A rock.,parking meter,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,375aa359
+805,805,,['IID'],,,,Rabbit,bear,0.0,False,1.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+813,813,,['IID'],,,,"A frisis
+ addCriterion
+The image shows a dog in mid-air, seemingly leapinging to catch an object. However, without additional context or details about the object, it's not possible to definitively state what the dog is getting ready to catch.",frisbee,0.0,False,1.5,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+821,821,,['IID'],,,,No,yes,0.0,False,2.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+829,829,,['IID'],,,,4,51,0.0,False,0.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+837,837,,['IID'],,,,A white background.,skis,0.0,False,0.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+845,845,,['IID'],,,,"The first train says ""Train 1"".",amtrak,0.0,False,0.9375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+853,853,,['IID'],,,,crib,bed,0.0,False,0.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+861,861,,['IID'],,,,No,no,1.0,True,2.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+869,869,,['IID'],,,,Penguins,elephants,0.0,False,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+877,877,,['IID'],,,,No,no,1.0,True,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+885,885,,['IID'],,,,0,8,0.0,False,0.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+893,893,,['IID'],,,,10,16,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+901,901,,['IID'],,,,Chess,frisbee,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+909,909,,['IID'],,,,0,2,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+917,917,,['IID'],,,,No.,yes,1.0,True,2.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+925,925,,['IID'],,,,No.,no,1.0,True,1.625,436,437,391,44,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+933,933,,['IID'],,,,No,no,1.0,True,1.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+941,941,,['IID'],,,,Water,water,1.0,True,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+949,949,,['IID'],,,,Blue,blue,1.0,True,2.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+957,957,,['IID'],,,,No.,yes,0.3333333333333333,True,0.625,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+965,965,,['IID'],,,,Halo,adidas,0.0,False,0.1875,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+973,973,,['IID'],,,,No,no,1.0,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+981,981,,['IID'],,,,No.,no,1.0,True,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+989,989,,['IID'],,,,Ford,volkswagen,0.3333333333333333,True,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+997,997,,['IID'],,,,No,no,1.0,True,1.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1e273fdb
+802,802,,['IID'],,,,No,no,1.0,True,1.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+810,810,,['IID'],,,,Yes.,yes,1.0,True,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+818,818,,['IID'],,,,2,10,0.0,False,1.0,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+826,826,,['IID'],,,,Eat and rest.,graze,0.0,False,0.75,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+834,834,,['IID'],,,,"The plaque says ""Thank you for your service.""",we remember,0.0,False,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+842,842,,['IID'],,,,White,white,1.0,True,2.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+850,850,,['IID'],,,,10:10,9:12,0.0,False,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+858,858,,['IID'],,,,Kitchen,kitchen,1.0,True,1.4375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+866,866,,['IID'],,,,"Collarar
+ addCriterion
+The image shows a cat wearing a collar around its neck.",tie,0.0,False,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+874,874,,['IID'],,,,No,yes,0.0,False,2.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+882,882,,['IID'],,,,Blue,red,0.0,False,0.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+890,890,,['IID'],,,,This image does not contain any type of train. It appears to be an empty white space.,passenger,0.0,False,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+898,898,,['IID'],,,,A fris,skateboard,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+906,906,,['IID'],,,,No,no,1.0,True,2.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+914,914,,['IID'],,,,Chess,wii,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+922,922,,['IID'],,,,Yes,no,0.0,False,0.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+930,930,,['IID'],,,,No,yes,0.3333333333333333,True,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+938,938,,['IID'],,,,"In the word ""foggy"".",on train,0.0,False,0.5625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+946,946,,['IID'],,,,Toaster and coffee maker.,blender and mixer,0.0,False,0.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+954,954,,['IID'],,,,0,1,0.3333333333333333,True,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+962,962,,['IID'],,,,White,white,1.0,True,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+970,970,,['IID'],,,,Player 10,girl in white,0.0,False,0.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+978,978,,['IID'],,,,No,yes,1.0,True,1.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+986,986,,['IID'],,,,No,no,1.0,True,0.625,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+994,994,,['IID'],,,,No,yes,0.0,False,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,478fa954
+807,807,,['IID'],,,,Footprints,footprints,1.0,True,1.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+815,815,,['IID'],,,,No,no,1.0,True,1.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+823,823,,['IID'],,,,No,no,1.0,True,1.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+831,831,,['IID'],,,,0,1,0.0,False,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+839,839,,['IID'],,,,He might be cold or in comfort.,not cold,0.0,False,0.375,437,438,391,45,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+847,847,,['IID'],,,,The baby is eating a banana.,carrot,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+855,855,,['IID'],,,,New York City,europe,0.0,False,0.4375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+863,863,,['IID'],,,,Concrete,asphalt,0.6666666666666666,True,1.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+871,871,,['IID'],,,,10,785,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+879,879,,['IID'],,,,0,3,0.0,False,1.375,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+887,887,,['IID'],,,,No,no,1.0,True,3.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+895,895,,['IID'],,,,15 minutes,1 hour,0.0,False,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+903,903,,['IID'],,,,0,1,0.0,False,1.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+911,911,,['IID'],,,,Yes.,no,0.0,False,1.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+919,919,,['IID'],,,,Science fiction,formal,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+927,927,,['IID'],,,,No,no,1.0,True,2.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+935,935,,['IID'],,,,No,yes,0.3333333333333333,True,1.125,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+943,943,,['IID'],,,,"The ball is white, the grass is green, and the jerseys are red and blue. 自动生成的文本",green,0.0,False,1.625,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+951,951,,['IID'],,,,Boy,boy,1.0,True,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+959,959,,['IID'],,,,"This appears to be a c
+ addCriterion
+The image provided does not contain any front of a pot, but it seems to be an empty white space.",pine cone,0.0,False,0.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+967,967,,['IID'],,,,Banners,wiimotes,0.0,False,0.1875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+975,975,,['IID'],,,,No,no,1.0,True,1.5,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+983,983,,['IID'],,,,Checkerboard,diamond,0.0,False,0.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+991,991,,['IID'],,,,"The image is blank, no woman is present.",crosswalk,0.0,False,0.0,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+999,999,,['IID'],,,,"Tulipsus
+ addCriterion
+The image appears to be a blank white space, indicating that there no flowers are shown in the image.",rose,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,1a83db82
+803,803,,['IID'],,,,10:10,12:53,0.0,False,0.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+811,811,,['IID'],,,,2,5,0.0,False,0.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+819,819,,['IID'],,,,No,yes,0.6666666666666666,True,1.75,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+827,827,,['IID'],,,,A blank white background.,flock of birds,0.0,False,0.875,426,427,391,34,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+835,835,,['IID'],,,,The skateboard is on a white surface.,manhole cover,0.0,False,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+843,843,,['IID'],,,,Right,right,1.0,True,0.875,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+851,851,,['IID'],,,,No,no,1.0,True,1.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+859,859,,['IID'],,,,0,5,0.0,False,0.75,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+867,867,,['IID'],,,,No.,yes,0.0,False,1.375,435,436,391,43,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+875,875,,['IID'],,,,No,yes,0.6666666666666666,True,2.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+883,883,,['IID'],,,,No,yes,0.0,False,3.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+891,891,,['IID'],,,,"The cat is sitting on a white surface, likely a table or countertop.",microwave,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+899,899,,['IID'],,,,White,black and white,0.0,False,0.0,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+907,907,,['IID'],,,,No.,no,1.0,True,1.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+915,915,,['IID'],,,,Tropicana,ice,0.0,False,1.75,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+923,923,,['IID'],,,,No,no,1.0,True,0.375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+931,931,,['IID'],,,,Two,4,0.3333333333333333,True,0.375,433,434,391,41,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+939,939,,['IID'],,,,Basketball,horse racing,0.0,False,0.875,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+947,947,,['IID'],,,,Three,1,0.3333333333333333,True,0.125,434,435,391,42,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+955,955,,['IID'],,,,9,1,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+963,963,,['IID'],,,,No,yes,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+971,971,,['IID'],,,,0,2,0.6666666666666666,True,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+979,979,,['IID'],,,,The sky.,phone,0.0,False,1.5,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+987,987,,['IID'],,,,Right,right,1.0,True,0.625,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+995,995,,['IID'],,,,No,yes,1.0,True,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,cb75aabf
+801,801,,['IID'],,,,No,no,1.0,True,2.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+809,809,,['IID'],,,,He's happy.,he's happy,0.6666666666666666,True,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+817,817,,['IID'],,,,No,no,1.0,True,3.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+825,825,,['IID'],,,,Red,blue,0.0,False,0.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+833,833,,['IID'],,,,Empty,half,0.0,False,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+841,841,,['IID'],,,,"They
+ addCriterion
+The animals are here for food.",water,0.0,False,0.625,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+849,849,,['IID'],,,,2,6,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+857,857,,['IID'],,,,"C
+
+ addCriterion
+This image is blank and does not contain any animals.",horses,0.0,False,0.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+865,865,,['IID'],,,,No,no,1.0,True,3.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+873,873,,['IID'],,,,"k
+ addCriterion
+The image you provided does not contain any enough for me to determine what actions the man and woman are depicted in the image are taking place.",holding,0.0,False,0.4375,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+881,881,,['IID'],,,,No,no,1.0,True,1.0,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+889,889,,['IID'],,,,0,9,0.0,False,0.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+897,897,,['IID'],,,,Dog,giraffe,0.0,False,1.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+905,905,,['IID'],,,,No.,no,1.0,True,2.875,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+913,913,,['IID'],,,,No,yes,0.0,False,0.25,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+921,921,,['IID'],,,,No,yes,0.0,False,1.0,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+929,929,,['IID'],,,,Yes.,yes,1.0,True,1.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+937,937,,['IID'],,,,Two,2,1.0,True,0.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+945,945,,['IID'],,,,No,yes,1.0,True,0.75,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+953,953,,['IID'],,,,Paint,spray paint,0.3333333333333333,True,3.0625,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+961,961,,['IID'],,,,No,no,1.0,True,2.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+969,969,,['IID'],,,,He is standing.,wakeboarding,0.0,False,0.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+977,977,,['IID'],,,,Kitchen,bathroom,0.0,False,0.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+985,985,,['IID'],,,,No.,no,1.0,True,2.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+993,993,,['IID'],,,,No,yes,1.0,True,1.375,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,7bec9540
+800,800,,['IID'],,,,No,no,1.0,True,2.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+808,808,,['IID'],,,,"They
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+ addCriterion
+
+
+",signs,0.0,False,0.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+816,816,,['IID'],,,,No,no,1.0,True,3.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+824,824,,['IID'],,,,Ramen,hot dog,0.0,False,0.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+832,832,,['IID'],,,,In the kitchen.,restaurant,0.0,False,0.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+840,840,,['IID'],,,,No,yes,0.6666666666666666,True,2.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+848,848,,['IID'],,,,0,4,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+856,856,,['IID'],,,,Banners,sign,0.3333333333333333,True,1.25,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+864,864,,['IID'],,,,No,no,1.0,True,4.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+872,872,,['IID'],,,,No,no,1.0,True,1.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+880,880,,['IID'],,,,No,yes,0.0,False,3.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+888,888,,['IID'],,,,Floor,table,0.0,False,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+896,896,,['IID'],,,,Circular,cylinder,0.0,False,0.875,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+904,904,,['IID'],,,,No,yes,1.0,True,3.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+912,912,,['IID'],,,,On a couch.,lap,0.0,False,0.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+920,920,,['IID'],,,,Rings,gloves,0.0,False,0.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+928,928,,['IID'],,,,Striped,plaid,0.0,False,0.5,437,438,391,45,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+936,936,,['IID'],,,,"They
+ addCriterion
+The animals appear to be resting or sleeping.",playing,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+944,944,,['IID'],,,,No,no,1.0,True,2.625,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+952,952,,['IID'],,,,Floor,floor,1.0,True,1.125,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+960,960,,['IID'],,,,0,1,0.0,False,0.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+968,968,,['IID'],,,,Biplane,bird,0.0,False,0.5,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+976,976,,['IID'],,,,No,no,1.0,True,1.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+984,984,,['IID'],,,,Green,green,1.0,True,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+992,992,,['IID'],,,,No,yes,0.0,False,3.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,73008d7d
+804,804,,['IID'],,,,Domestic,domestic,1.0,True,0.375,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+812,812,,['IID'],,,,Strawberry,cake,0.0,False,1.9375,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+820,820,,['IID'],,,,White,tan,0.0,False,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+828,828,,['IID'],,,,"The taller man is wearing a hat that appears to be floating above his head, which is unusual and likely digitally altered.",helmet,0.0,False,1.125,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+836,836,,['IID'],,,,Red,red,1.0,True,1.5,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+844,844,,['IID'],,,,No,no,1.0,True,3.125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+852,852,,['IID'],,,,No,yes,0.0,False,0.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+860,860,,['IID'],,,,1,2,0.0,False,0.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+868,868,,['IID'],,,,No one,catcher,0.0,False,0.8125,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+876,876,,['IID'],,,,No,yes,1.0,True,1.75,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+884,884,,['IID'],,,,No,no,1.0,True,1.375,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+892,892,,['IID'],,,,4,4,1.0,True,2.375,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+900,900,,['IID'],,,,No Smoking,no chairs,0.0,False,0.625,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+908,908,,['IID'],,,,No,no,1.0,True,0.125,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+916,916,,['IID'],,,,Basketball,skateboarding,0.0,False,0.5,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+924,924,,['IID'],,,,White,yellow,0.0,False,1.25,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+932,932,,['IID'],,,,No,no,1.0,True,0.875,428,429,391,36,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+940,940,,['IID'],,,,0,0,1.0,True,1.875,430,431,391,38,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+948,948,,['IID'],,,,The sun.,rain,0.0,False,1.0,431,432,391,39,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+956,956,,['IID'],,,,Yes,no,0.0,False,0.125,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+964,964,,['IID'],,,,No,yes,0.0,False,1.25,427,428,391,35,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+972,972,,['IID'],,,,Brown,blonde,0.3333333333333333,True,0.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+980,980,,['IID'],,,,0,0,1.0,True,1.75,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+988,988,,['IID'],,,,Wood,wood,1.0,True,1.625,429,430,391,37,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1
+996,996,,['IID'],,,,Plant,vase,0.3333333333333333,True,0.25,432,433,391,40,Qwen/Qwen2.5-VL-7B-Instruct,65f312e1

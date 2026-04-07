@@ -1,0 +1,13 @@
+# flash-attn==2.8.1
+
+accelerate
+auto-gptq
+autoawq
+optimum==1.27.0
+datasets
+torch
+torchvision
+transformers==4.55.0
+qwen-vl-utils[decord]
+pandas
+numpy
